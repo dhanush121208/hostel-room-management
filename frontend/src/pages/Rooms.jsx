@@ -61,6 +61,7 @@ function Rooms() {
           initial={editing}
           onSave={handleSave}
           onCancel={() => setEditing(null)}
+          existingRooms={rooms}
         />
       )}
 
